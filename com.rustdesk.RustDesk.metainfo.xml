@@ -82,7 +82,7 @@
             <li>Add keyboard mode to Display settings #17236</li>
             <li>feat: add custom client options to hide session toolbar actions and menus #17318</li>
             <li>ci: add linux riscv64 build #16374</li>
-            <li>Feature: Address book & accessible devices side panels resizable #17153</li>
+            <li>Feature: Address book and accessible devices side panels resizable #17153</li>
         </ul>
 
         <p>Changes</p>
