@@ -92,6 +92,66 @@
         </ul>
       </description>
     </release>
+    <release version="1.5.4" date="2026-12-05">
+      <url type="details">https://github.com/rustdesk/rustdesk/releases/tag/1.5.4</url>
+      <description>
+        <ul>
+            <li>feat: support custom Quit button text in incoming-only clients #16968</li>
+            <li>feat: allow custom clients to hide username and password login #17092</li>
+            <li>Feat: Windows, and an option to skip firewall rules #17107</li>
+            <li>feat(linux): ship DRM capture in every Linux package behind allow-drm-capture #17089</li>
+            <li>Make the idle API heartbeat interval configurable #17256</li>
+            <li>Add keyboard mode to Display settings #17236</li>
+            <li>feat: add custom client options to hide session toolbar actions and menus #17318</li>
+            <li>ci: add linux riscv64 build #16374</li>
+            <li>Feature: Address book and accessible devices side panels resizable #17153</li>
+        </ul>
+
+        <p>Changes</p>
+        <ul>
+            <li>refact: Remove outdated selinux helper card #17197</li>
+            <li>Update rustls to 0.23.46 #17371</li>
+        </ul>
+
+        <p>Fixes</p>
+        <ul>
+            <li>clipboard: declare file sizes in the Windows file list #16240</li>
+            <li>fix(linux): preserve maximized layout after minimize and restore #16988</li>
+            <li>fix(linux): forward horizontal wheel events through uinput #16986</li>
+            <li>fix(lang): pick the Norwegian translation for no and nn locales #17010</li>
+            <li>fix(fs): recognise compressed file extensions in any letter case #17017</li>
+            <li>fix: subscribe clipboard services from permission switches only after authorization #17065</li>
+            <li>fix: ignore keyboard and clipboard switches on non-remote connections #17062</li>
+            <li>fix: win, reg update, check #17040</li>
+            <li>fix(linux): keep the cursor visible over blank X11 cursors #17078</li>
+            <li>fix(linux/uinput): round relative mouse moves symmetrically #17087</li>
+            <li>Initialize libsodium before anything uses it #16974</li>
+            <li>fix(wayland): preserve unmatched streams and validate display offset cache #17073</li>
+            <li>Fix/privacy mode2 initialization #17090</li>
+            <li>fix: omit preset address book password from sysinfo uploads #17130</li>
+            <li>fix(ci): keep the caret in dialog text fields on Flutter 3.44 desktop builds #17146</li>
+            <li>Fix/cm chat remote input #17119</li>
+            <li>Fix/tcp websocket error propagation #16946</li>
+            <li>fix(linux): capture Wayland portals that offer only DMA-BUF (niri) #17175</li>
+            <li>fix(fs): compare modified time in whole seconds in write confirmation #17290</li>
+            <li>Drmtap packet min #17286</li>
+            <li>fix(linux): reap xrandr child process in change_resolution_directly #17213</li>
+            <li>fix(wayland): no "select the screen" hint when the restore token skips the picker #17319</li>
+            <li>fix(wayland): send portal wheel scrolls as discrete steps #17295</li>
+            <li>Fix/unix ipc auth #17235</li>
+            <li>fix(linux): keep the window background transparent with Flutter >= 3.27 #17347</li>
+            <li>fix(clipboard): avoid triggering lazy macOS file URL providers #17328</li>
+            <li>fix(flutter): leave no orphan "waiting for image" dialog on reconnect #17357</li>
+            <li>Fix/privacy mode display crash recovery #17333</li>
+            <li>fix: keep the Telegram bot token out of logs and off TLS fallback #17375</li>
+            <li>fix(linux): wake the tray event loop at its WaitUntil deadline #17403</li>
+            <li>fix: improve close reason delivery during session shutdown #17279</li>
+            <li>fix(linux): restrict root terminals to the active root desktop #17395</li>
+            <li>fix(linux): do not start --server while the system is entering sleep #17373</li>
+            <li>Fix remote ID text being selected when peer suggestions refresh on Flutter 3.44 desktop #17419</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.5.3" date="2026-11-09">
       <url type="details">https://github.com/rustdesk/rustdesk/releases/tag/1.5.3</url>
       <description>
