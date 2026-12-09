@@ -70,6 +70,28 @@
     <control>pointing</control>
   </supports>
   <releases>
+    <release version="1.5.5" date="2026-12-08">
+      <url type="details">https://github.com/rustdesk/rustdesk/releases/tag/1.5.5</url>
+      <description>
+        <ul>
+            <li>feat: optionally close other connections with the remote desktop window #17447</li>
+            <li>feat(client): add options to hide camera, terminal, and TCP tunneling menu entries on the controller #17442</li>
+        </ul>
+
+        <p>Changes</p>
+        <ul>
+            <li>revert(clipboard): drop the macOS file-url ownership check (#17328, #17435) #17476</li>
+        </ul>
+
+        <p>Fixes</p>
+        <ul>
+          <li>fix(flutter): let Tab leave the shortcut recorder #17421</li>
+          <li>fix: wait briefly for the peer after rejecting a pending connection #17445</li>
+          <li>fix(flutter): show session names in the CM tab dropdown #17444</li>
+          <li>fix(linux): revoke uinput connections on logind session changes #17483</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.5.4" date="2026-12-05">
       <url type="details">https://github.com/rustdesk/rustdesk/releases/tag/1.5.4</url>
       <description>

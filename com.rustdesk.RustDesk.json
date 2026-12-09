@@ -50,8 +50,8 @@
           "only-arches": [
             "aarch64"
           ],
-          "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.deb",
-          "sha256": "501fe586cddfc6333c371ab16a91502f3607d11f5fe776110b82fe70b188d3ef",
+          "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.deb",
+          "sha256": "3d9e5f106b7844a306f6b7041075c47510693b62b3aff3b37d69edb99e5d2520",
           "dest-filename": "rustdesk.deb",
           "x-checker-data": {
             "type": "json",
@@ -65,8 +65,8 @@
           "only-arches": [
             "x86_64"
           ],
-          "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.deb",
-          "sha256": "a211bbc1bc90c613fc337d3d93030f0e922a37bb6c53126f3a36a3c678f0a696",
+          "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.deb",
+          "sha256": "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f",
           "dest-filename": "rustdesk.deb",
           "x-checker-data": {
             "type": "json",
